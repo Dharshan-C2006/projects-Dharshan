@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+    background-color: salmon;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+
+.tasks-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px;
+}
+
+.task-box {
+    box-shadow: 0px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    background-color: sandybrown;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.task-box h2 {
+    margin: 0 0 5px;
+}
+
+.task-box p {
+    margin: 0 0 10px;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid;
+    background-color: #e24444;
+}
+
+.add-task-form {
+    display: none; /* Changed from 'flex' as it's not being used */
+    flex-direction: column;
+    border: 2px solid;
+    border-radius: 10px;
+    padding: 10px;
+    width: 90%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+.add-task-form input {
+    width: 90%;
+    display: block;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.add-task-btn {
+    background-color: #4D00B2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.add-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background-color: #4D00B2;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+}
